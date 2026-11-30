@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "perseus",
+      "title": "Perseus Digital Library",
+      "type": "Texts",
+      "level": "All levels",
+      "topic": "Classical literature",
+      "tags": ["texts", "translations", "lexicon"],
+      "url": "https://www.perseus.tufts.edu/hopper/",
+      "notes": "SAMPLE ENTRY. Latin and Greek texts with word-by-word parsing tools. Delete or replace.",
+      "related": ["whitakers"],
+      "added": "2026-12-01"
+    },
+    {
+      "id": "whitakers",
+      "title": "Whitaker's Words",
+      "type": "Dictionary",
+      "level": "All levels",
+      "topic": "Vocabulary",
+      "tags": ["dictionary", "parser"],
+      "url": "",
+      "notes": "SAMPLE ENTRY. Latin-to-English word parser. Add the link you use. Delete or replace.",
+      "related": ["perseus"],
+      "added": "2026-12-01"
+    }
+  ]
+}

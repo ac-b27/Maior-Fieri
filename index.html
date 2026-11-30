@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2A1130">
+<meta name="description" content="A collected home for Latin resources: texts, grammar, vocabulary and tools.">
+<title>Latin Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <svg class="mark" viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 33V15h4l10 14V15h4v18h-4L19 19v14z" fill="currentColor"/></svg>
+  <h1>latina</h1>
+  <p class="tagline">legenda et discenda</p>
+  <a class="btn" href="#resources">Browse resources</a>
+</header>
+<main id="resources">
+  <section class="controls" aria-label="Search and filters">
+    <input id="q" type="search" placeholder="Search title, tags or notes" aria-label="Search">
+    <select id="f-type" aria-label="Type"><option value="">All types</option></select>
+    <select id="f-level" aria-label="Level"><option value="">All levels</option></select>
+    <select id="f-topic" aria-label="Topic"><option value="">All topics</option></select>
+  </section>
+  <p id="count" role="status"></p>
+  <section id="list" class="list"></section>
+</main>
+<footer class="foot">Latin resources, collected in one place.</footer>
+<script src="app.js"></script>
+</body>
+</html>
